@@ -2,4 +2,4 @@
 # A team needs its full name (organisation/team) and write access to the repository.
 
 # swi-metobs-caching pulls these files before every run
-* @UNIS-Svalbard-Weather-Information/swi_coman
+* @svalbard-watch/swi_coman
