@@ -29,8 +29,11 @@ jobs:
         with:
           persist-credentials: false
 
+      # pytest runs the unittest tests too, and fails below the coverage floor in .coveragerc.
       - name: Test the validator
-        run: python3 -m unittest discover -s tests -v
+        run: |
+          python3 -m pip install --quiet pytest pytest-cov
+          python3 -m pytest -v
 
       - name: Check the structure of the station files
         run: python3 scripts/validate_stations.py stations
